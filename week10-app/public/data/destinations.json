@@ -1,0 +1,8 @@
+[
+ {"id":"kigali","name":"Kigali","region":"Kigali","type":"City","description":"Capital city: memorials, markets, coffee and nightlife.","activities":[{"name":"Kigali Genocide Memorial visit","cost":0},{"name":"City tour and Kimironko market","cost":25000},{"name":"Coffee tasting experience","cost":15000}]},
+ {"id":"musanze","name":"Musanze","region":"Northern","type":"Wildlife","description":"Gateway to Volcanoes National Park and the mountain gorillas.","activities":[{"name":"Gorilla trekking permit","cost":1500000},{"name":"Golden monkey tracking","cost":100000},{"name":"Musanze caves tour","cost":30000}]},
+ {"id":"rubavu","name":"Rubavu","region":"Western","type":"Lake","description":"Beaches and sunsets on Lake Kivu.","activities":[{"name":"Lake Kivu boat trip","cost":40000},{"name":"Beach day and kayaking","cost":20000}]},
+ {"id":"nyungwe","name":"Nyungwe","region":"Western","type":"Nature","description":"Ancient rainforest with chimpanzees and a canopy walkway.","activities":[{"name":"Canopy walkway","cost":60000},{"name":"Chimpanzee trekking","cost":250000}]},
+ {"id":"akagera","name":"Akagera","region":"Eastern","type":"Wildlife","description":"Savannah safari with the Big Five.","activities":[{"name":"Game drive","cost":120000},{"name":"Boat safari on Lake Ihema","cost":70000}]},
+ {"id":"huye","name":"Huye","region":"Southern","type":"Culture","description":"Cultural capital with the National Museum of Rwanda.","activities":[{"name":"National Museum visit","cost":10000},{"name":"Traditional dance and crafts","cost":15000}]}
+]
