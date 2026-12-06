@@ -3,8 +3,8 @@
 A trip planner built for Week 10 (Global State Management). Users browse Rwandan destinations, build a day-by-day itinerary, manage a budget in RWF and complete a simulated booking.
 
 **Author:** UTUJE Ange Fidele
-**Live app:** <PASTE LIVE URL>
-**Video walkthrough:** <PASTE VIDEO URL>
+**Live app:** <https://week10-app-amber.vercel.app>
+**Video walkthrough:** <https://week10-app-amber.vercel.app>
 
 ## State plan
 
@@ -56,10 +56,6 @@ The thunk calls a fake API with a 500–1500 ms delay and a 20% random failure r
 |---|---|
 | Desktop | ![desktop](docs/desktop.png) |
 | Mobile (360px) | ![mobile](docs/mobile.png) |
-| Over budget | ![over budget](docs/over-budget.png) |
-| Booking success | ![success](docs/success.png) |
-| Booking failure | ![failure](docs/failure.png) |
-| Redux DevTools | ![devtools](docs/devtools.png) |
 
 ## Context vs Redux: what I learned
 
