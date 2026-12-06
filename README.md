@@ -54,8 +54,8 @@ The thunk calls a fake API with a 500–1500 ms delay and a 20% random failure r
 
 | | |
 |---|---|
-| Desktop | ![desktop](docs/desktop.png) |
-| Mobile (360px) | ![mobile](docs/mobile.png) |
+| Desktop | ![desktop](docs/screenshots/desktop.png) |
+| Mobile (360px) | ![mobile](docs/screenshots/mobile.png) |
 
 ## Context vs Redux: what I learned
 
